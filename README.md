@@ -41,8 +41,8 @@ Dataset ini **imbalanced** (mayoritas pengunjung tidak membeli).
 ## 🧠 Machine Learning Approach
 
 ### Model
-- **Support Vector Machine (SVM)**
-- `class_weight="balanced"` untuk menangani imbalance
+- **Gradient Boosting**
+- `smote` untuk menangani imbalance
 - Probabilitas menggunakan **Platt Scaling**
 
 ### Feature Engineering
@@ -54,10 +54,7 @@ Dilakukan menggunakan `FunctionTransformer` dalam pipeline, antara lain:
 - `ReturningVisitor`
 - `Weekend_Returning`
 
-### Threshold Tuning
-- Threshold **tidak menggunakan default 0.5**
-- Threshold ditentukan berdasarkan evaluasi model (ROC / F1)
-- Threshold disimpan terpisah dan digunakan saat inference
+
 
 ---
 
@@ -83,3 +80,4 @@ final-ds-dibimbing/
     ├── 2_EDA.py
     ├── 3_Revenue_Prediction.py
     └── 4_Contact.py
+
