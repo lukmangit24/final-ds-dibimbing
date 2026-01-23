@@ -4,3 +4,5 @@ numpy
 scikit-learn==1.3.2
 joblib
 requests
+matplotlib>=3.7
+seaborn>=0.12
